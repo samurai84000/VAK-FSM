@@ -1,0 +1,758 @@
+#Build: Synplify (R) O-2018.09-SP1, Build 3588R, Nov 27 2018
+#install: /vol/synopsys/fpga/O-2018.09-SP1
+#OS: Linux 
+#Hostname: huntress.ece.northwestern.edu
+
+# Mon Apr 13 13:32:59 2026
+
+#Implementation: VAK
+
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys HDL Compiler, Version comp2018q4p1, Build 004R, Built Nov 27 2018 21:19:49
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys Verilog Compiler, Version comp2018q4p1, Build 004R, Built Nov 27 2018 21:19:49
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/altera.v" (library work)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/cycloneive.v" (library work)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v" (library work)
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53001:16:53001:28|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53051:16:53051:27|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53060:16:53060:28|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53074:16:53074:27|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53221:20:53221:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53226:20:53226:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53229:20:53229:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53232:20:53232:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53346:20:53346:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53351:20:53351:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53354:20:53354:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53357:20:53357:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53446:20:53446:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53451:20:53451:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53454:20:53454:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53457:20:53457:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53545:20:53545:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53550:20:53550:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53553:20:53553:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53556:20:53556:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53642:20:53642:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53647:20:53647:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53650:20:53650:32|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53653:20:53653:31|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53861:12:53861:24|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":53875:12:53875:23|Read directive translate_on.
+@N: CG334 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":54140:12:54140:24|Read directive translate_off.
+@N: CG333 :"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_mf.v":54154:12:54154:23|Read directive translate_on.
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_lpm.v" (library work)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/altera/quartus_prime181/altera_primitives.v" (library work)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/vlog/hypermods.v" (library __hyper__lib__)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/vlog/umr_capim.v" (library snps_haps)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/synip/hcei/zceistubs.v" (library snps_haps)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/vlog/scemi_objects.v" (library snps_haps)
+@I::"/vol/synopsys/fpga/O-2018.09-SP1/lib/vlog/scemi_pipes.svh" (library snps_haps)
+@I::"/home/tnj0921/Documents/VAK/FSM.sv" (library work)
+@I::"/home/tnj0921/Documents/VAK/spi_master_mode0.sv" (library work)
+@I::"/home/tnj0921/Documents/VAK/top.sv" (library work)
+Verilog syntax check successful!
+Selecting top level module top
+@N: CG364 :"/home/tnj0921/Documents/VAK/FSM.sv":1:7:1:9|Synthesizing module FSM in library work.
+@W: CG133 :"/home/tnj0921/Documents/VAK/FSM.sv":28:26:28:33|Object temp_reg is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/tnj0921/Documents/VAK/FSM.sv":28:36:28:43|Object soil_reg is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/tnj0921/Documents/VAK/FSM.sv":28:46:28:53|Object vBat_reg is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"/home/tnj0921/Documents/VAK/FSM.sv":28:56:28:65|Object cSolar_reg is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on FSM .......
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[511][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[510][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[509][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[508][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[507][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[506][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[505][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[504][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[503][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[502][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[501][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[500][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[499][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[498][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[497][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[496][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[495][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[494][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[493][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[492][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[491][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[490][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[489][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[488][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[487][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[486][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[485][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[484][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[483][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[482][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[481][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[480][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[479][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[478][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[477][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[476][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[475][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[474][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[473][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[472][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[471][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[470][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[469][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[468][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[467][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[466][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[465][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[464][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[463][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[462][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[461][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[460][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[459][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[458][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[457][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[456][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[455][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[454][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[453][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[452][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[451][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[450][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[449][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[448][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[447][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[446][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[445][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[444][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[443][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[442][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[441][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[440][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[439][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[438][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[437][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[436][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[435][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[434][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[433][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[432][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[431][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[430][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[429][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[428][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[427][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[426][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[425][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[424][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[423][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[422][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[421][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[420][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[419][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[418][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[417][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[416][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[415][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[414][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[413][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Feedback mux created for signal data_buffer[412][7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+
+Only the first 100 messages of id 'CL282' are reported. To see all messages use 'report_messages -log /home/tnj0921/Documents/VAK/synlog/proj_1_compiler.srr -id CL282' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {CL282} -count unlimited' in the Tcl shell.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit curr_state[3] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL260 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning register bit 3 of curr_state[3:0]. If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@N: CG364 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":1:7:1:22|Synthesizing module spi_master_mode0 in library work.
+Running optimization stage 1 on spi_master_mode0 .......
+@N: CG364 :"/home/tnj0921/Documents/VAK/top.sv":1:7:1:9|Synthesizing module top in library work.
+Running optimization stage 1 on top .......
+Running optimization stage 2 on top .......
+Running optimization stage 2 on spi_master_mode0 .......
+Running optimization stage 2 on FSM .......
+@N: CL134 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Found RAM data_buffer, depth=512, width=8
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[0] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[1] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[2] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[3] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[4] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[5] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[8] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit read_ptr[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[0] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[1] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[2] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[3] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[4] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[5] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[8] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[9] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Optimizing register bit fram_addr_ptr[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL169 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning unused register fram_addr_ptr[15:0]. Make sure that there are no unused intermediate registers.
+@W: CL169 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning unused register read_ptr[15:0]. Make sure that there are no unused intermediate registers.
+@W: CL169 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning unused register buf_ptr[8:0]. Make sure that there are no unused intermediate registers.
+@W: CL169 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning unused register data_buffer[7:0]. Make sure that there are no unused intermediate registers.
+@W: CL169 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Pruning unused register byte_step[1:0]. Make sure that there are no unused intermediate registers.
+@N: CL159 :"/home/tnj0921/Documents/VAK/FSM.sv":8:33:8:40|Input adc_data is unused.
+@N: CL159 :"/home/tnj0921/Documents/VAK/FSM.sv":16:17:16:24|Input spi_done is unused.
+@N: CL159 :"/home/tnj0921/Documents/VAK/FSM.sv":18:23:18:33|Input spi_rx_byte is unused.
+@N: CL159 :"/home/tnj0921/Documents/VAK/FSM.sv":19:17:19:25|Input master_cs is unused.
+
+For a summary of runtime and memory usage per design unit, please see file:
+==========================================================
+@L: /home/tnj0921/Documents/VAK/synwork/layer0.rt.csv
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 83MB peak: 86MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Apr 13 13:33:00 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys Synopsys Netlist Linker, Version comp2018q4p1, Build 004R, Built Nov 27 2018 21:19:49
+
+@N|Running in 64-bit mode
+File /home/tnj0921/Documents/VAK/synwork/layer0.srs changed - recompiling
+@N: NF107 :"/home/tnj0921/Documents/VAK/top.sv":1:7:1:9|Selected library: work cell: top view verilog as top level
+@N: NF107 :"/home/tnj0921/Documents/VAK/top.sv":1:7:1:9|Selected library: work cell: top view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 67MB peak: 68MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Apr 13 13:33:00 2026
+
+###########################################################]
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 3MB peak: 4MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Apr 13 13:33:00 2026
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys Synopsys Netlist Linker, Version comp2018q4p1, Build 004R, Built Nov 27 2018 21:19:49
+
+@N|Running in 64-bit mode
+File /home/tnj0921/Documents/VAK/synwork/proj_1_comp.srs changed - recompiling
+@N: NF107 :"/home/tnj0921/Documents/VAK/top.sv":1:7:1:9|Selected library: work cell: top view verilog as top level
+@N: NF107 :"/home/tnj0921/Documents/VAK/top.sv":1:7:1:9|Selected library: work cell: top view verilog as top level
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 67MB peak: 68MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Apr 13 13:33:01 2026
+
+###########################################################]
+# Mon Apr 13 13:33:01 2026
+
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys Intel FPGA Technology Pre-mapping, Version maprc, Build 4745R, Built Nov 27 2018 21:14:52
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 98MB peak: 99MB)
+
+@A: MF827 |No constraint file specified.
+@N: MF284 |Setting synthesis effort to medium for the design
+@L: /home/tnj0921/Documents/VAK/proj_1_scck.rpt 
+Printing clock  summary report in "/home/tnj0921/Documents/VAK/proj_1_scck.rpt" file 
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 101MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 101MB)
+
+@W: FA406 |Environment variable QUARTUS_ROOTDIR not set. Cannot determine PAR version.
+@N: MF284 |Setting synthesis effort to medium for the design
+
+Finished Clear Box Flow. (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 117MB)
+
+@N: MH105 |UMR3 is only supported for HAPS-80.
+@N: MH105 |UMR3 is only supported for HAPS-80.
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 117MB)
+
+
+
+Clock Summary
+******************
+
+          Start       Requested     Requested     Clock        Clock                   Clock
+Level     Clock       Frequency     Period        Type         Group                   Load 
+--------------------------------------------------------------------------------------------
+0 -       top|clk     1.0 MHz       1000.000      inferred     Inferred_clkgroup_0     31   
+============================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+            Clock     Source        Clock Pin                   Non-clock Pin     Non-clock Pin
+Clock       Load      Pin           Seq Example                 Seq Example       Comb Example 
+-----------------------------------------------------------------------------------------------
+top|clk     31        clk(port)     spi_inst.clk_div[1:0].C     -                 -            
+===============================================================================================
+
+@W: MT530 :"/home/tnj0921/Documents/VAK/FSM.sv":35:4:35:12|Found inferred clock top|clk which controls 31 sequential elements including fsm_inst.curr_state[2:0]. This clock has no specified timing constraint which may adversely impact design performance. 
+
+Finished Pre Mapping Phase.
+@N: BN225 |Writing default property annotation file /home/tnj0921/Documents/VAK/proj_1.sap.
+
+Starting constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 118MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 118MB)
+
+None
+None
+
+Finished constraint checker (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 118MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 31MB peak: 118MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Mon Apr 13 13:33:02 2026
+
+###########################################################]
+# Mon Apr 13 13:33:02 2026
+
+
+Copyright (C) 1994-2018 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify (R)
+Build: O-2018.09-SP1
+Install: /vol/synopsys/fpga/O-2018.09-SP1
+OS: Red Hat Enterprise Linux 8.10 (Ootpa)
+Hostname: huntress.ece.northwestern.edu
+max virtual memory: unlimited (bytes)
+max user processes: 126617
+max stack size: 8388608 (bytes)
+
+
+Implementation : VAK
+Synopsys Intel FPGA Technology Mapper, Version maprc, Build 4745R, Built Nov 27 2018 21:14:52
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 98MB peak: 99MB)
+
+@N: MF284 |Setting synthesis effort to medium for the design
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 98MB peak: 100MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 98MB peak: 100MB)
+
+@W: FA406 |Environment variable QUARTUS_ROOTDIR not set. Cannot determine PAR version.
+@N: MF284 |Setting synthesis effort to medium for the design
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 116MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 116MB)
+
+@N: MO231 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Found counter in view:work.spi_master_mode0(verilog) instance bit_cnt[2:0] 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[7] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[7] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[6] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[6] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[5] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[5] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[4] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[4] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[3] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[3] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[2] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[2] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[1] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[1] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance recv_reg[0] (in view: work.spi_master_mode0(verilog)) of type view:PrimLib.dff(prim) because it does not drive other instances.
+@A: BN291 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Boundary register recv_reg[0] (in view: work.spi_master_mode0(verilog)) is packed into a complex cell. To disable register packing, set syn_keep=1 on the net between the register and the complex cell. 
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 116MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 116MB)
+
+
+Starting factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 116MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 116MB)
+
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance spi_inst.done (in view: work.top(verilog)) of type view:ALTERA_APEX.S_DFFE_N(PRIM) because it does not drive other instances.
+@N: BN362 :"/home/tnj0921/Documents/VAK/spi_master_mode0.sv":37:4:37:12|Removing sequential instance spi_inst.cs (in view: work.top(verilog)) of type view:ALTERA_APEX.S_DFFE_N(PRIM) because it does not drive other instances.
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 118MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 118MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 118MB)
+
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 117MB peak: 119MB)
+
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 105MB peak: 119MB)
+
+Writing Analyst data base /home/tnj0921/Documents/VAK/proj_1.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 119MB)
+
+Writing Verilog Netlist and constraint files
+Writing .vqm output for Quartus
+
+Writing scf file... (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 117MB peak: 119MB)
+
+@N: BW103 |The default time unit for the Synopsys Constraint File (SDC or FDC) is 1ns.
+@N: BW107 |Synopsys Constraint File capacitance units using default value of 1pF 
+Writing FDC file /home/tnj0921/Documents/VAK/proj_1_synplify.fdc
+
+Finished Writing Verilog Netlist and constraint files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 115MB peak: 119MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 116MB peak: 119MB)
+
+@W: MT420 |Found inferred clock top|clk with period 1000.00ns. Please declare a user-defined clock on port clk.
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Mon Apr 13 13:33:02 2026
+#
+
+
+Top view:               top
+Requested Frequency:    1.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 997.406
+
+                   Requested     Estimated     Requested     Estimated                 Clock        Clock              
+Starting Clock     Frequency     Frequency     Period        Period        Slack       Type         Group              
+-----------------------------------------------------------------------------------------------------------------------
+top|clk            1.0 MHz       385.5 MHz     1000.000      2.594         997.406     inferred     Inferred_clkgroup_0
+=======================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks             |    rise  to  rise     |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-----------------------------------------------------------------------------------------------------------
+Starting  Ending   |  constraint  slack    |  constraint  slack  |  constraint  slack  |  constraint  slack
+-----------------------------------------------------------------------------------------------------------
+top|clk   top|clk  |  1000.000    997.406  |  No paths    -      |  No paths    -      |  No paths    -    
+===========================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: top|clk
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                           Starting                                           Arrival            
+Instance                   Reference     Type       Pin     Net               Time        Slack  
+                           Clock                                                                 
+-------------------------------------------------------------------------------------------------
+fsm_inst.curr_state[1]     top|clk       dffeas     q       curr_state[1]     0.845       997.406
+fsm_inst.curr_state[0]     top|clk       dffeas     q       curr_state[0]     0.845       997.437
+spi_inst.state[0]          top|clk       dffeas     q       state[0]          0.845       997.886
+fsm_inst.curr_state[2]     top|clk       dffeas     q       curr_state[2]     0.845       997.888
+spi_inst.state[1]          top|clk       dffeas     q       state[1]          0.845       997.892
+spi_inst.clk_div[0]        top|clk       dffeas     q       clk_div[0]        0.845       997.954
+spi_inst.clk_div[1]        top|clk       dffeas     q       clk_div[1]        0.845       997.968
+spi_inst.bit_cnt[0]        top|clk       dffeas     q       bit_cnt[0]        0.845       998.417
+spi_inst.bit_cnt[1]        top|clk       dffeas     q       bit_cnt[1]        0.845       998.418
+spi_inst.bit_cnt[2]        top|clk       dffeas     q       bit_cnt[2]        0.845       998.439
+=================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                           Starting                                                       Required            
+Instance                   Reference     Type       Pin     Net                           Time         Slack  
+                           Clock                                                                              
+--------------------------------------------------------------------------------------------------------------
+fsm_inst.curr_state[1]     top|clk       dffeas     ena     curr_state_1_0_0__g0_0_o2     999.923      997.406
+fsm_inst.curr_state[0]     top|clk       dffeas     d       curr_state_1_0_0__g0_0        1000.527     997.855
+spi_inst.bit_cnt[2]        top|clk       dffeas     d       bit_cnt_e2_0_g3               1000.527     997.886
+spi_inst.sclk              top|clk       dffeas     ena     cs_0_0_g0_i_o4                999.923      997.954
+spi_inst.state[0]          top|clk       dffeas     ena     cs_0_0_g0_i_o4                999.923      997.954
+spi_inst.state[2]          top|clk       dffeas     ena     cs_0_0_g0_i_o4                999.923      997.954
+spi_inst.bit_cnt[0]        top|clk       dffeas     ena     bit_cnt_e0_0_g0_i_o4_x_i      999.923      997.962
+spi_inst.bit_cnt[1]        top|clk       dffeas     ena     bit_cnt_e0_0_g0_i_o4_x_i      999.923      997.962
+spi_inst.bit_cnt[2]        top|clk       dffeas     ena     bit_cnt_e0_0_g0_i_o4_x_i      999.923      997.962
+spi_inst.bit_cnt[1]        top|clk       dffeas     d       bit_cnt_e1_0_g3               1000.527     998.366
+==============================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      1000.000
+    - Setup time:                            0.690
+    + Intrinsic clock delay:                 0.613
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         999.923
+
+    - Propagation time:                      1.904
+    - Intrinsic clock delay:                 0.613
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     997.406
+
+    Number of logic level(s):                2
+    Starting point:                          fsm_inst.curr_state[1] / q
+    Ending point:                            fsm_inst.curr_state[1] / ena
+    The start point is clocked by            top|clk [rising] on pin clk
+    The end   point is clocked by            top|clk [rising] on pin clk
+
+Instance / Net                                                Pin         Pin               Arrival     No. of    
+Name                                Type                      Name        Dir     Delay     Time        Fan Out(s)
+------------------------------------------------------------------------------------------------------------------
+fsm_inst.curr_state[1]              dffeas                    q           Out     0.232     0.845       -         
+curr_state[1]                       Net                       -           -       0.429     -           10        
+fsm_inst.curr_state_RNIEL7V[0]      cycloneive_lcell_comb     datac       In      -         1.274       -         
+fsm_inst.curr_state_RNIEL7V[0]      cycloneive_lcell_comb     combout     Out     0.429     1.703       -         
+curr_state_1_0_0__g0_0_o2_a_x       Net                       -           -       0.326     -           1         
+fsm_inst.curr_state_RNIF3HU1[2]     cycloneive_lcell_comb     datad       In      -         2.029       -         
+fsm_inst.curr_state_RNIF3HU1[2]     cycloneive_lcell_comb     combout     Out     0.155     2.184       -         
+curr_state_1_0_0__g0_0_o2           Net                       -           -       0.333     -           2         
+fsm_inst.curr_state[1]              dffeas                    ena         In      -         2.517       -         
+==================================================================================================================
+Total path delay (propagation time + ICD at startpoint + setup - ICD at endpoint) of 2.594 is 1.506(58.1%) logic and 1.088(41.9%) route.
+Path delay compensated for clock skew. Clock skew is added to clock-to-out value, and is subtracted from setup time value
+*Arrival time includes intrinsic clock delay at start point and clock delay at startpoint
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+None
+
+Finished final timing analysis (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 117MB peak: 119MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 117MB peak: 119MB)
+
+##### START OF AREA REPORT #####[
+Design view:work.top(verilog)
+Selecting part EP4CE6E22A7
+@N: FA174 |The following device usage report estimates place and route data. Please look at the place and route report for final resource usage.
+
+Total combinational functions 23 of 6272 ( 0%)
+Logic element usage by number of inputs
+		  4 input functions 	 10
+		  3 input functions 	 8
+		  <=2 input functions 	 5
+Logic elements by mode
+		  normal mode            23
+		  arithmetic mode        0
+Total registers 12 of 6272 ( 0%)
+I/O pins 27 of 180 (15%), total I/O based on largest package of this part.
+
+Number of I/O registers
+			Input DDRs    :0
+			Output DDRs   :0
+
+DSP Blocks:     0  (0 nine-bit DSP elements).
+DSP Utilization: 0.00% of available 15 blocks (30 nine-bit).
+ShiftTap:       0  (0 registers)
+Ena:             7
+Sload:           0
+Sclr:            0
+Total ESB:      0 bits 
+
+##### END OF AREA REPORT #####]
+
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 23MB peak: 119MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Mon Apr 13 13:33:02 2026
+
+###########################################################]
